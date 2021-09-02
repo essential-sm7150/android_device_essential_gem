@@ -19,3 +19,24 @@ prebuilt_etc {
     vendor: true,
     src: "gnss_antenna_info.conf",
 }
+
+prebuilt_etc {
+
+    name: "izat.conf",
+    vendor: true,
+    src: "izat.conf",
+}
+
+prebuilt_etc {
+
+    name: "lowi.conf",
+    vendor: true,
+    src: "lowi.conf",
+}
+
+prebuilt_etc {
+
+    name: "sap.conf",
+    vendor: true,
+    src: "sap.conf",
+}
