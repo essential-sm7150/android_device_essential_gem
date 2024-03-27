@@ -627,6 +627,9 @@ service vendor.vppservice /vendor/bin/vppservice
 on property:vendor.rild.libpath=*
     setprop rild.libpath ${vendor.rild.libpath}
 
+on property:init.svc.vendor.qcrild=stopped
+    stop vendor.radio-config-1-1-wrapper
+
 service chre /vendor/bin/chre
     class late_start
     user system

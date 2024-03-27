@@ -271,7 +271,7 @@ PRODUCT_CHARACTERISTICS := nosdcard
 # Telephony
 PRODUCT_PACKAGES += \
     android.hardware.radio@1.4-service.legacy \
-    android.hardware.radio.config@1.0-service
+    android.hardware.radio.config@1.1-service.wrapper
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/qti_whitelist.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist.xml \
