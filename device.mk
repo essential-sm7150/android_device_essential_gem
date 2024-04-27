@@ -250,6 +250,9 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_CHARACTERISTICS := nosdcard
 
 # Telephony
+PRODUCT_PACKAGES += \
+    android.hardware.radio@1.4-service.legacy
+
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.ims.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.ims.xml \
     frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml \
