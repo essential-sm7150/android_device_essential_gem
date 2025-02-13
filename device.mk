@@ -156,7 +156,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     init.qcom.post_boot.sh \
-    init.radio.sh
+    init.radio.sh \
+    init.qcom.usb.sh
 
 # ION
 $(call soong_config_set_bool,libion,legacy_impl,true)
@@ -244,7 +245,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel/power-libperfmgr \
     hardware/lineage/interfaces/power-libperfmgr \
-    hardware/qcom-caf/common/libqti-perfd-client
+    hardware/qcom-caf/common/libqti-perfd-client \
+    vendor/qcom/opensource/usb/etc
 
 # Storage
 PRODUCT_CHARACTERISTICS := nosdcard
