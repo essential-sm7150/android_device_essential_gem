@@ -101,6 +101,10 @@ ro.zygote.disable_gl_preload=1
 # FRP
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
 
+# Logging
+persist.log.tag.QC2Buf=W
+persist.log.tag.QC2V4l2Codec=E
+
 # Media
 debug.stagefright.c2inputsurface=-1
 media.stagefright.thumbnail.prefer_hw_codecs=true
