@@ -1,0 +1,5 @@
+# Camera
+ftm.camera.probe.    u:object_r:vendor_camera_prop:s0
+
+# Radio
+persist.dbg.override.    u:object_r:vendor_radio_prop:s0
