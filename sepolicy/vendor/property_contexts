@@ -1,0 +1,5 @@
+# Audio
+persist.audio.fluence.    u:object_r:vendor_audio_prop:s0
+
+# Camera
+ftm.camera.probe.    u:object_r:vendor_camera_prop:s0
