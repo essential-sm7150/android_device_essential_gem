@@ -1,0 +1,10 @@
+# Partitions
+/dev/block/platform/soc/1d84000.ufshc/by-name/nvdef_[ab]    u:object_r:vendor_custom_ab_block_device:s0
+
+# ToF Sensor
+/sys/devices/virtual/input/input[0-9]+/do_flush            u:object_r:vendor_sysfs_laser:s0
+/sys/devices/virtual/input/input[0-9]+/enable_ps_sensor    u:object_r:vendor_sysfs_laser:s0
+/(vendor|system/vendor)/bin/vl53l1_daemon_main             u:object_r:vendor_vl53l1_exec:s0
+
+# Vendor init scripts
+/(vendor|system/vendor)/bin/init\.radio\.sh    u:object_r:vendor_qti_init_shell_exec:s0

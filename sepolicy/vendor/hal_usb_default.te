@@ -1,0 +1,2 @@
+# canSwitchRole() probes the read-only dual_role_usb nodes for write access
+dontaudit hal_usb_default self:capability dac_override;
