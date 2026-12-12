@@ -2,7 +2,6 @@
 af.fast_track_multiplier=1
 audio.deep_buffer.media=true
 audio.offload.video=true
-persist.audio.fluence.voicecall=true
 persist.vendor.audio.avs.afe_api_version=2
 persist.vendor.audio.ras.enabled=false
 persist.vendor.audio.speaker.prot.enable=true
