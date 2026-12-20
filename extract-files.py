@@ -27,15 +27,22 @@ namespace_imports = [
     'vendor/qcom/opensource/display',
 ]
 
-blob_fixups: blob_fixups_user_type = {
-    'system_ext/etc/permissions/qcrilhook.xml': blob_fixup()
-        .regex_replace('/system/', '/system_ext/'),
+
+def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}_{partition}' if partition == 'vendor' else None
+
+
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
     (
-        'vendor/bin/cnd',
-        'vendor/bin/imsdatadaemon',
-        'vendor/lib64/libril-qc-hal-qmi.so',
-    ): blob_fixup()
-        .add_needed('libhidlbase-v32.so'),
+        'com.qualcomm.qti.dpm.api@1.0',
+        'vendor.qti.imsrtpservice@3.0',
+    ): lib_fixup_vendor_suffix,
+}
+
+blob_fixups: blob_fixups_user_type = {
+    'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
+        .add_needed('libgui_shim.so'),
     'vendor/lib/hw/audio.primary.gem.so': blob_fixup()
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     'vendor/lib64/hw/camera.qcom.so': blob_fixup()
@@ -52,16 +59,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/mediadrm/libwvdrmengine.so',
     ): blob_fixup()
         .add_needed('libcrypto_shim.so'),
-    ## TEMP ##
-    (
-        'vendor/lib64/com.quicinc.cne.api@1.0.so',
-        'vendor/lib64/com.quicinc.cne.api@1.1.so',
-        'vendor/lib64/com.quicinc.cne.server@2.0.so',
-        'vendor/lib64/com.quicinc.cne.server@2.1.so',
-        'vendor/lib64/com.quicinc.cne.server@2.2.so',
-        'vendor/lib64/vendor.qti.hardware.data.qmi@1.0.so',
-    ): blob_fixup()
-        .add_needed('libhidlbase_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

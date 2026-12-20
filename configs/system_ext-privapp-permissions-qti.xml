@@ -10,11 +10,10 @@
 
     <privapp-permissions package="org.codeaurora.ims">
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+        <permission name="android.permission.MODIFY_PHONE_STATE"/>
         <permission name="android.permission.READ_PRECISE_PHONE_STATE"/>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
         <permission name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME"/>
+        <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
     </privapp-permissions>
-
-    <!-- Required by com.qualcomm.qcrilmsgtunnel -->
-    <library name="android.hidl.manager@1.0-java"
-        file="/system/framework/android.hidl.manager-V1.0-java.jar" />
 </permissions>
