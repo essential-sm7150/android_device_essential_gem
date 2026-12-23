@@ -1,6 +1,11 @@
+
+
 cc_library_shared {
+
     name: "libgnss",
     vendor: true,
+
+    sanitize: GNSS_SANITIZE,
 
     shared_libs: [
         "libutils",
@@ -19,7 +24,6 @@ cc_library_shared {
     ],
 
     cflags: ["-fno-short-enums"] + GNSS_CFLAGS,
-
     header_libs: [
         "libgps.utils_headers",
         "libloc_core_headers",
